@@ -11,7 +11,7 @@
         <Summary>The web browser from Google</Summary>
         <Description> Google Chrome is a browser that combines a minimal design with sophisticated technology to make the web faster, safer, and easier.</Description>
         <License>EULA</License>
-        <Archive sha1sum="88e1505ce1eee86071faaadb20e3482f84b4ae1e" type="binary">https://dl.google.com/linux/chrome/deb/pool/main/g/google-chrome-beta/google-chrome-beta_159.0.8154.13-1_amd64.deb</Archive>
+        <Archive sha1sum="28123ee5e3a55a028c04b95bec4706a3c6220bce" type="binary">https://dl.google.com/linux/chrome/deb/pool/main/g/google-chrome-beta/google-chrome-beta_160.0.8195.7-1_amd64.deb</Archive>
 
         <BuildDependencies>
             <Dependency>libxscrnsaver</Dependency>
@@ -24,15 +24,16 @@
         <Name>google-chrome-beta</Name>
         <Icon>google-chrome</Icon>
         <Files>
+            <Path fileType="executable">/opt/google/chrome-beta</Path>
             <Path fileType="executable">/usr/bin</Path>
             <Path fileType="data">/usr/share/appdata</Path>
             <Path fileType="data">/usr/share/applications</Path>
+            <Path fileType="data">/usr/share/gnome-control-center</Path>
             <Path fileType="data">/usr/share/icons</Path>
+            <Path fileType="data">/usr/share/menu</Path>
+            <Path fileType="data">/usr/share/metainfo/</Path>
             <Path fileType="doc">/usr/share/doc</Path>
             <Path fileType="man">/usr/share/man</Path>
-            <Path fileType="data">/usr/share/gnome-control-center</Path>
-            <Path fileType="data">/usr/share/menu</Path>
-            <Path fileType="executable">/opt/google/chrome-beta</Path>
         </Files>
         <RuntimeDependencies>
             <Dependency>libxscrnsaver</Dependency>
@@ -41,6 +42,14 @@
     </Package>
 
     <History>
+        <Update release="530">
+            <Date>12-07-2026</Date>
+            <Version>160.0.8195.7</Version>
+            <Comment>Update to 160.0.8195.7</Comment>
+            <Name>Thomas Staudinger</Name>
+            <Email>Staudi.Kaos@gmail.com</Email>
+        </Update>
+
         <Update release="529">
             <Date>11-20-2026</Date>
             <Version>159.0.8154.13</Version>
