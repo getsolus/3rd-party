@@ -11,7 +11,7 @@
         <Summary>TeamViewer</Summary>
         <Description>Elegantly simple and extremely fast remote support, remote access, online collaboration and meetings; these are the tools for an interconnected world limited only by your imagination.</Description>
         <License>https://www.teamviewer.com/en/eula/</License>
-        <Archive sha1sum="baa78db244554cf46ac0c7903e5dd835ae17b608" type="binary">https://dl.teamviewer.com/download/linux/version_15x/teamviewer_15.83.3_amd64.deb</Archive>
+        <Archive sha1sum="f5e664bc220f7da5bab8d2ea78af3c43da22064b" type="binary">https://dl.teamviewer.com/download/linux/version_15x/teamviewer_15.84.7_amd64.deb</Archive>
         <BuildDependencies>
             <Dependency>binutils</Dependency>
         </BuildDependencies>
@@ -21,10 +21,9 @@
         <RuntimeDependencies>
             <Dependency>libpng12</Dependency>
             <Dependency>minizip-ng</Dependency>
-            <Dependency>qt5-multimedia</Dependency>
-            <Dependency>qt5-quickcontrols</Dependency>
-            <Dependency>qt5-webkit</Dependency>
-            <Dependency>qt5-x11extras</Dependency>
+            <Dependency>qt6-multimedia</Dependency>
+            <Dependency>qt6-declarative</Dependency>
+            <Dependency>qt6-webengine</Dependency>
         </RuntimeDependencies>
         <Name>teamviewer</Name>
         <Icon>teamviewer</Icon>
@@ -39,6 +38,14 @@
     </Package>
 
     <History>
+        <Update release="123">
+            <Date>12-07-2026</Date>
+            <Version>15.84.7</Version>
+            <Comment>Update to 15.84.7</Comment>
+            <Name>Thomas Staudinger</Name>
+            <Email>Staudi.Kaos@gmail.com</Email>
+        </Update>
+
         <Update release="122">
             <Date>10-31-2026</Date>
             <Version>15.83.3</Version>
