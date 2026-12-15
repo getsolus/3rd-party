@@ -11,7 +11,7 @@
         <Summary>TeamViewer</Summary>
         <Description>Elegantly simple and extremely fast remote support, remote access, online collaboration and meetings; these are the tools for an interconnected world limited only by your imagination.</Description>
         <License>https://www.teamviewer.com/en/eula/</License>
-        <Archive sha1sum="f5e664bc220f7da5bab8d2ea78af3c43da22064b" type="binary">https://dl.teamviewer.com/download/linux/version_15x/teamviewer_15.84.7_amd64.deb</Archive>
+        <Archive sha1sum="808a2373512644e80cc35fb2fdb62626ca69dd0a" type="binary">https://dl.teamviewer.com/download/linux/version_15x/teamviewer_15.84.8_amd64.deb</Archive>
         <BuildDependencies>
             <Dependency>binutils</Dependency>
         </BuildDependencies>
@@ -38,6 +38,14 @@
     </Package>
 
     <History>
+        <Update release="124">
+            <Date>12-15-2026</Date>
+            <Version>15.84.8</Version>
+            <Comment>Update to 15.84.8</Comment>
+            <Name>Thomas Staudinger</Name>
+            <Email>Staudi.Kaos@gmail.com</Email>
+        </Update>
+
         <Update release="123">
             <Date>12-07-2026</Date>
             <Version>15.84.7</Version>
