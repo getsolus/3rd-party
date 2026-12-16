@@ -11,7 +11,7 @@
         <Summary>The web browser from Google</Summary>
         <Description> Google Chrome is a browser that combines a minimal design with sophisticated technology to make the web faster, safer, and easier.</Description>
         <License>EULA</License>
-        <Archive sha1sum="18c8ab4a550288063ad26e14f4c401d2a8f5998a" type="binary">https://dl.google.com/linux/chrome/deb/pool/main/g/google-chrome-beta/google-chrome-beta_160.0.8195.19-1_amd64.deb</Archive>
+        <Archive sha1sum="d933302a436b4e53b7e17566b72b011cff880648" type="binary">https://dl.google.com/linux/chrome/deb/pool/main/g/google-chrome-beta/google-chrome-beta_161.0.8219.4-1_amd64.deb</Archive>
 
         <BuildDependencies>
             <Dependency>libxscrnsaver</Dependency>
@@ -42,6 +42,14 @@
     </Package>
 
     <History>
+        <Update release="532">
+            <Date>12-16-2026</Date>
+            <Version>161.0.8219.4</Version>
+            <Comment>Update to 161.0.8219.4</Comment>
+            <Name>Thomas Staudinger</Name>
+            <Email>Staudi.Kaos@gmail.com</Email>
+        </Update>
+
         <Update release="531">
             <Date>12-15-2026</Date>
             <Version>160.0.8195.19</Version>
